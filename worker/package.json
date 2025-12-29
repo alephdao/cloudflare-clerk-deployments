@@ -1,0 +1,16 @@
+{
+  "name": "cloudflare-clerk-website-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@clerk/backend": "^2.29.0",
+    "@cloudflare/workers-types": "^4.20251229.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.54.0"
+  }
+}

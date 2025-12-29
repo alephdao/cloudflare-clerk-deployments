@@ -1,0 +1,5 @@
+name = "cloudflare-clerk-website-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Don't put secrets here! Use: npx wrangler secret put CLERK_SECRET_KEY

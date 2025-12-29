@@ -1,0 +1,2 @@
+# Clerk secret key (NEVER expose in frontend)
+CLERK_SECRET_KEY=sk_test_xxxxx
